@@ -1,6 +1,6 @@
 # The Pharaoh’s Gamble — Probability & Statistics Project
 
-**Live Playable Game & Probability Lab:** https://omar-aloush.github.io/pharaohs-gamble/
+**Live Playable Game & Probability Lab:** https://aloutech.me/pharaohs-gamble/ *(GitHub Pages; also serves via `http://aloutech.me/pharaohs-gamble/`)*
 
 An interactive probability game, live **7-tab Probability Lab**, **2,000,000-game Python Monte Carlo simulator**, and **formula-driven Excel analysis workbook** built for **Probability & Statistics (Chapters 2–5 & Excel Labs 4–8, Zewail City)**.
 
@@ -52,7 +52,7 @@ python3 pharaohs_gamble.py --play
 ---
 
 ## Running a Classroom Experiment
-1. Share https://omar-aloush.github.io/pharaohs-gamble/ with classmates.
+1. Share https://aloutech.me/pharaohs-gamble/ with classmates.
 2. Leave **Show Math** **OFF** (`Blind Experiment` mode) and enter a **Participant ID** (e.g., `P-01`).
 3. Have each player complete **5–10 rounds** (~3 minutes).
 4. Open **Expedition journal & stats** → click **Export Excel A–L CSV** and paste into `09_Player_Data_Input` in `Pharaohs_Gamble_Analysis.xlsx` (or merge multiple teammates' CSVs directly in the web app with **Import / Merge CSV**).
